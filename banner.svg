@@ -1,11 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380">
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset=".55" stop-color="#111827"/><stop offset="1" stop-color="#1e1b4b"/></linearGradient>
-<linearGradient id="a" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#38bdf8"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#fb923c"/></linearGradient></defs>
-<rect width="1200" height="380" rx="28" fill="url(#g)"/>
-<circle cx="1050" cy="60" r="180" fill="#38bdf8" opacity=".12"/><circle cx="1120" cy="330" r="150" fill="#fb923c" opacity=".10"/>
-<text x="64" y="92" font-family="Inter,Arial,sans-serif" font-size="22" letter-spacing="6" fill="#38bdf8">FULL-STACK ENGINEER · MUMBAI · REMOTE</text>
-<text x="60" y="178" font-family="Inter,Arial,sans-serif" font-size="76" font-weight="800" fill="#f8fafc">Arshad Chaudhary</text>
-<rect x="64" y="205" width="220" height="6" rx="3" fill="url(#a)"/>
-<text x="64" y="258" font-family="Inter,Arial,sans-serif" font-size="27" fill="#cbd5e1">I build websites, e-commerce stores &amp; apps people actually use.</text>
-<text x="64" y="322" font-family="ui-monospace,Menlo,monospace" font-size="21" fill="#94a3b8">Next.js · React · TypeScript · Node.js · Spring Boot · PostgreSQL</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070b16"/><stop offset=".6" stop-color="#0f172a"/><stop offset="1" stop-color="#2e1065"/></linearGradient>
+<linearGradient id="a" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#fb923c"/></linearGradient></defs>
+<rect width="1200" height="420" rx="30" fill="url(#g)"/>
+<g opacity=".18" stroke="#38bdf8"><path d="M0 340 L1200 180" /><path d="M0 390 L1200 230"/></g>
+<circle cx="1080" cy="40" r="210" fill="#7c3aed" opacity=".16"/><circle cx="90" cy="430" r="180" fill="#0891b2" opacity=".14"/>
+<rect x="64" y="52" width="330" height="38" rx="19" fill="#052e2b" stroke="#14b8a6"/>
+<circle cx="88" cy="71" r="7" fill="#2dd4bf"/><text x="106" y="78" font-family="Inter,Arial" font-size="18" fill="#99f6e4">Available · Remote roles</text>
+<text x="64" y="168" font-family="Inter,Arial" font-size="82" font-weight="850" fill="#f8fafc">Arshad Chaudhary</text>
+<text x="66" y="216" font-family="Inter,Arial" font-size="30" font-weight="650" fill="url(#a)">Full-Stack Engineer</text>
+<text x="66" y="262" font-family="Inter,Arial" font-size="24" fill="#cbd5e1">Websites, e-commerce &amp; apps — shipped for real clients.</text>
+<g font-family="Inter,Arial" font-size="20" fill="#e2e8f0">
+<rect x="64" y="300" width="150" height="62" rx="14" fill="#ffffff" opacity=".07"/><text x="86" y="340" font-weight="800" font-size="28">4</text><text x="116" y="340">clients</text>
+<rect x="232" y="300" width="170" height="62" rx="14" fill="#ffffff" opacity=".07"/><text x="254" y="340" font-weight="800" font-size="28">8</text><text x="284" y="340">projects</text>
+<rect x="420" y="300" width="210" height="62" rx="14" fill="#ffffff" opacity=".07"/><text x="442" y="340">Mumbai · Remote</text></g>
+<g><rect x="800" y="92" width="336" height="238" rx="18" fill="#020617" stroke="#334155"/>
+<circle cx="830" cy="120" r="7" fill="#f87171"/><circle cx="856" cy="120" r="7" fill="#fbbf24"/><circle cx="882" cy="120" r="7" fill="#34d399"/>
+<text x="828" y="168" font-family="ui-monospace,Menlo,monospace" font-size="19" fill="#7dd3fc">const arshad = {</text>
+<text x="856" y="200" font-family="ui-monospace,Menlo,monospace" font-size="19" fill="#e2e8f0">stack: ["Next.js","Node"],</text>
+<text x="856" y="232" font-family="ui-monospace,Menlo,monospace" font-size="19" fill="#e2e8f0">also: ["Spring","Docker"],</text>
+<text x="856" y="264" font-family="ui-monospace,Menlo,monospace" font-size="19" fill="#fda4af">hireable: true</text>
+<text x="828" y="298" font-family="ui-monospace,Menlo,monospace" font-size="19" fill="#7dd3fc">}</text></g>
 </svg>

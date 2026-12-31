@@ -27,6 +27,4 @@
 <p align="center"><img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arshad-WD&layout=compact&theme=tokyonight&hide_border=true&bg_color=0b1020&title_color=38bdf8"/></p>
 <p align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=Arshad-WD&theme=tokyo-night&hide_border=true&bg_color=0b1020&area=true" width="100%"/></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Arshad-WD/Arshad-WD/output/github-contribution-grid-snake-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Arshad-WD/Arshad-WD/output/github-contribution-grid-snake.svg"/><img alt="Contribution snake" src="https://raw.githubusercontent.com/Arshad-WD/Arshad-WD/output/github-contribution-grid-snake.svg"/></picture></p>
-
 <p align="center"><sub>Open to remote software / full-stack roles · Mumbai, India</sub></p>

@@ -3,7 +3,7 @@
 <p align="center">
 <a href="https://jenixweblancer.in"><img src="https://img.shields.io/badge/Portfolio-jenixweblancer.in-0a0a0b?style=for-the-badge&logo=vercel&logoColor=d6b25e"/></a>
 <a href="https://www.linkedin.com/in/arshad-chaudhary-388312288/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0a0a0b?style=for-the-badge&logo=linkedin&logoColor=d6b25e"/></a>
-<a href="https://app.digital-merchflow.com"><img src="https://img.shields.io/badge/MerchFlow-Live-0a0a0b?style=for-the-badge&logoColor=d6b25e"/></a>
+<a href="https://mast-solutions.vercel.app"><img src="https://img.shields.io/badge/Mast_Solution-Live-0a0a0b?style=for-the-badge&logoColor=d6b25e"/></a>
 </p>
 
 > Full-stack engineer in Mumbai. I take products from idea to production — storefronts, dashboards, payment flows and the backend behind them. **4 clients · 8 projects shipped.**

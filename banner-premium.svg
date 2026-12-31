@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a0a0b"/><stop offset="1" stop-color="#171717"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d6b25e"/><stop offset="1" stop-color="#f5d78e"/></linearGradient></defs>
+<rect width="1200" height="440" fill="url(#g)"/>
+<g stroke="#ffffff" opacity=".08"><path d="M56 0V440M1144 0V440M0 56H1200M0 384H1200"/></g>
+<text x="56" y="96" font-family="ui-monospace,Menlo,monospace" font-size="17" letter-spacing="4" fill="#a3a3a3">ARSHAD CHAUDHARY — PORTFOLIO INDEX</text>
+<circle cx="1046" cy="88" r="6" fill="#d6b25e"/><text x="1064" y="95" font-family="ui-monospace,Menlo,monospace" font-size="17" fill="#e5e5e5">OPEN</text>
+<text x="52" y="222" font-family="Georgia,serif" font-size="96" font-weight="700" fill="#fafafa">Full-Stack</text>
+<text x="52" y="318" font-family="Georgia,serif" font-size="96" font-style="italic" fill="url(#gold)">Engineer</text>
+<g font-family="ui-monospace,Menlo,monospace" font-size="18" fill="#d4d4d4">
+<text x="790" y="190">MUMBAI · REMOTE</text><text x="790" y="228">4 CLIENTS / 8 PROJECTS</text>
+<text x="790" y="266">NEXT.JS · NODE · SPRING</text><text x="790" y="304">IMMEDIATE JOINER</text></g>
+<path d="M56 384H1144" stroke="#d6b25e" stroke-width="1.5"/>
+</svg>

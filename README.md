@@ -1,30 +1,39 @@
-<p align="center"><img src="./banner.svg" width="100%" alt="Arshad Chaudhary"/></p>
-
-<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=I+build+websites%2C+stores+%26+apps;Next.js+%C2%B7+React+%C2%B7+TypeScript+%C2%B7+Node.js;Spring+Boot+%C2%B7+PostgreSQL+%C2%B7+Docker;4+clients+%C2%B7+8+projects+shipped" alt="Typing"/></p>
+<p align="center"><img src="./banner.svg" width="100%" alt="Arshad Chaudhary — Mumbai Local, Full-Stack Line"/></p>
 
 <p align="center">
-<a href="https://jenixweblancer.in"><img src="https://img.shields.io/badge/Portfolio-jenixweblancer.in-111827?style=for-the-badge&logo=vercel&logoColor=white"/></a>
-<a href="https://www.linkedin.com/in/arshad-chaudhary-388312288/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://app.digital-merchflow.com"><img src="https://img.shields.io/badge/MerchFlow-Live-7c3aed?style=for-the-badge"/></a>
-<img src="https://komarev.com/ghpvc/?username=Arshad-WD&style=for-the-badge&color=0b1020&label=Profile+views"/>
+<a href="https://jenixweblancer.in"><b>Portfolio</b></a> ·
+<a href="https://app.digital-merchflow.com"><b>MerchFlow (live)</b></a> ·
+<a href="https://www.linkedin.com/in/arshad-chaudhary-388312288/"><b>LinkedIn</b></a>
 </p>
 
-## ⚡ Selected work
-<table><tr>
-<td width="33%"><h3>🛍️ MerchFlow</h3><p>Multi-merchant payment-link platform, live with real merchant users.</p><p><code>Next.js</code> <code>TypeScript</code></p><a href="https://app.digital-merchflow.com"><b>Live →</b></a></td>
-<td width="33%"><h3>☁️ SkyDrive</h3><p>Cloud storage from scratch — malware scan on upload, role-based sharing.</p><p><code>Spring Boot</code> <code>Docker</code> <code>MinIO</code></p><a href="https://github.com/Arshad-WD/SkyDrive"><b>Code →</b></a></td>
-<td width="33%"><h3>🏆 BountySentry</h3><p>DAO bug bounty platform — <b>1st Runner-Up</b>.</p><p><code>TypeScript</code> <code>Web3</code></p><a href="https://github.com/Arshad-WD/BountySentry"><b>Code →</b></a></td>
-</tr></table>
+### 🚉 Stations on this line
 
-## 🧰 Stack
-<p align="center"><img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,nodejs,nestjs,spring,java,postgres,mysql,prisma,docker,tailwind,git,github,vercel&perline=16"/></p>
+**MerchFlow** — payment links for merchants, live with real users · [visit](https://app.digital-merchflow.com)
+**SkyDrive** — cloud storage from scratch, malware scan on every upload · [code](https://github.com/Arshad-WD/SkyDrive)
+**BountySentry** — DAO bug bounty, 1st Runner-Up · [code](https://github.com/Arshad-WD/BountySentry)
 
-## 📊 GitHub in numbers
+`Next.js` `React` `TypeScript` `Node.js` `NestJS` `Spring Boot` `PostgreSQL` `Prisma` `Docker` `React Native`
+
+---
+
+### 🎮 While the train arrives — 60-second game
+
+**Q1. A merchant wants payment links without a full store. What did I ship?**
+<details><summary>Reveal</summary><b>MerchFlow</b> — live at app.digital-merchflow.com</details>
+
+**Q2. A file upload could be malware. What happens in SkyDrive?**
+<details><summary>Reveal</summary>Every upload is scanned with <b>ClamAV</b> before it is stored in MinIO.</details>
+
+**Q3. Guess the stack behind this profile's pinned work.**
+<details><summary>Reveal</summary>Next.js + TypeScript on the front, Node/Nest and Spring Boot behind, PostgreSQL underneath.</details>
+
+**Score:** 3/3 — you read profiles properly. [Say hello on LinkedIn](https://www.linkedin.com/in/arshad-chaudhary-388312288/)
+
+---
+
 <p align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Arshad-WD&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0b1020&title_color=38bdf8&icon_color=a78bfa"/>
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=Arshad-WD&theme=tokyonight&hide_border=true&background=0b1020"/>
+<img height="155" src="https://github-readme-stats.vercel.app/api?username=Arshad-WD&show_icons=true&theme=default&hide_border=true&bg_color=f4f1ea&title_color=b91c1c&icon_color=111827"/>
+<img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arshad-WD&layout=compact&theme=default&hide_border=true&bg_color=f4f1ea&title_color=b91c1c"/>
 </p>
-<p align="center"><img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arshad-WD&layout=compact&theme=tokyonight&hide_border=true&bg_color=0b1020&title_color=38bdf8"/></p>
-<p align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=Arshad-WD&theme=tokyo-night&hide_border=true&bg_color=0b1020&area=true" width="100%"/></p>
 
-<p align="center"><sub>Open to remote software / full-stack roles · Mumbai, India</sub></p>
+<p align="center"><sub>Next station: your team · Remote · Immediate joiner</sub></p>

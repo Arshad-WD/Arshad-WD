@@ -1,24 +1,25 @@
-```text
-$ whoami
-arshad-chaudhary — full-stack engineer, mumbai · remote
+<p align="center"><img src="./banner.svg" alt="Arshad Chaudhary — Full-Stack Engineer" width="100%"/></p>
 
-$ cat stack.txt
-next.js · react · typescript · node.js · nestjs
-spring-boot · postgresql · prisma · react-native · docker
+<p align="center">
+  <a href="https://jenixweblancer.in"><img src="https://img.shields.io/badge/Portfolio-jenixweblancer.in-0b1020?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/arshad-chaudhary-388312288/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://app.digital-merchflow.com"><img src="https://img.shields.io/badge/MerchFlow-Live-7c3aed?style=for-the-badge"/></a>
+</p>
 
-$ ls ./shipped
-merchflow/    payment links for merchants, live with real users
-skydrive/     cloud storage from scratch, malware scan on upload
-bountysentry/ dao bug bounty platform — 1st runner-up
+## Selected work
 
-$ ./stats --clients
-4 clients · 8 projects delivered
+| Project | What it is | Stack |
+|---|---|---|
+| **[MerchFlow](https://app.digital-merchflow.com)** | Multi-merchant payment-link platform, live with real merchant users | Next.js · TypeScript |
+| **[SkyDrive](https://github.com/Arshad-WD/SkyDrive)** | Cloud storage from scratch, malware scan on every upload | Spring Boot · Docker · MinIO |
+| **[BountySentry](https://github.com/Arshad-WD/BountySentry)** | DAO bug bounty platform — 1st Runner-Up | TypeScript |
 
-$ open links
-portfolio  https://jenixweblancer.in
-merchflow  https://app.digital-merchflow.com
-linkedin   https://www.linkedin.com/in/arshad-chaudhary-388312288/
+> **4 clients · 8 projects delivered** — dashboards, e-commerce, automation and scheduling systems.
 
-$ status
-open to software / full-stack roles — remote
-```
+## Stack
+
+<p>
+<img src="https://skillicons.dev/icons?i=nextjs,react,ts,nodejs,nestjs,spring,postgres,prisma,docker,tailwind" alt="Tech stack"/>
+</p>
+
+<p align="center"><sub>Open to software / full-stack roles · Remote</sub></p>

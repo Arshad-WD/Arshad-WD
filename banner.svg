@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset=".55" stop-color="#111827"/><stop offset="1" stop-color="#1e1b4b"/></linearGradient>
+<linearGradient id="a" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#38bdf8"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#fb923c"/></linearGradient></defs>
+<rect width="1200" height="380" rx="28" fill="url(#g)"/>
+<circle cx="1050" cy="60" r="180" fill="#38bdf8" opacity=".12"/><circle cx="1120" cy="330" r="150" fill="#fb923c" opacity=".10"/>
+<text x="64" y="92" font-family="Inter,Arial,sans-serif" font-size="22" letter-spacing="6" fill="#38bdf8">FULL-STACK ENGINEER · MUMBAI · REMOTE</text>
+<text x="60" y="178" font-family="Inter,Arial,sans-serif" font-size="76" font-weight="800" fill="#f8fafc">Arshad Chaudhary</text>
+<rect x="64" y="205" width="220" height="6" rx="3" fill="url(#a)"/>
+<text x="64" y="258" font-family="Inter,Arial,sans-serif" font-size="27" fill="#cbd5e1">I build websites, e-commerce stores &amp; apps people actually use.</text>
+<text x="64" y="322" font-family="ui-monospace,Menlo,monospace" font-size="21" fill="#94a3b8">Next.js · React · TypeScript · Node.js · Spring Boot · PostgreSQL</text>
+</svg>

@@ -1,39 +1,24 @@
-<p align="center"><img src="./banner.svg" width="100%" alt="Arshad Chaudhary — Mumbai Local, Full-Stack Line"/></p>
+<p align="center"><img src="./banner.svg" width="100%" alt="Arshad Chaudhary — Full-Stack Engineer"/></p>
 
-<p align="center">
-<a href="https://jenixweblancer.in"><b>Portfolio</b></a> ·
-<a href="https://app.digital-merchflow.com"><b>MerchFlow (live)</b></a> ·
-<a href="https://www.linkedin.com/in/arshad-chaudhary-388312288/"><b>LinkedIn</b></a>
-</p>
+<p align="center"><a href="https://jenixweblancer.in"><b>Portfolio</b></a> &nbsp;·&nbsp; <a href="https://app.digital-merchflow.com"><b>MerchFlow</b></a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/arshad-chaudhary-388312288/"><b>LinkedIn</b></a></p>
 
-### 🚉 Stations on this line
+### Index
 
-**MerchFlow** — payment links for merchants, live with real users · [visit](https://app.digital-merchflow.com)
-**SkyDrive** — cloud storage from scratch, malware scan on every upload · [code](https://github.com/Arshad-WD/SkyDrive)
-**BountySentry** — DAO bug bounty, 1st Runner-Up · [code](https://github.com/Arshad-WD/BountySentry)
+| # | Project | Status | Stack |
+|---|---|---|---|
+| 01 | **[MerchFlow](https://app.digital-merchflow.com)** — payment links for merchants | Live, real users | Next.js · TypeScript |
+| 02 | **[SkyDrive](https://github.com/Arshad-WD/SkyDrive)** — cloud storage, malware scan on upload | Built from scratch | Spring Boot · Docker · MinIO |
+| 03 | **[BountySentry](https://github.com/Arshad-WD/BountySentry)** — DAO bug bounty | 1st Runner-Up | TypeScript |
 
-`Next.js` `React` `TypeScript` `Node.js` `NestJS` `Spring Boot` `PostgreSQL` `Prisma` `Docker` `React Native`
+**Practice** — 4 clients, 8 projects: dashboards, e-commerce, automation, scheduling.
 
----
-
-### 🎮 While the train arrives — 60-second game
-
-**Q1. A merchant wants payment links without a full store. What did I ship?**
-<details><summary>Reveal</summary><b>MerchFlow</b> — live at app.digital-merchflow.com</details>
-
-**Q2. A file upload could be malware. What happens in SkyDrive?**
-<details><summary>Reveal</summary>Every upload is scanned with <b>ClamAV</b> before it is stored in MinIO.</details>
-
-**Q3. Guess the stack behind this profile's pinned work.**
-<details><summary>Reveal</summary>Next.js + TypeScript on the front, Node/Nest and Spring Boot behind, PostgreSQL underneath.</details>
-
-**Score:** 3/3 — you read profiles properly. [Say hello on LinkedIn](https://www.linkedin.com/in/arshad-chaudhary-388312288/)
+**Stack** — Next.js · React · TypeScript · Node.js · NestJS · Spring Boot · PostgreSQL · Prisma · React Native · Docker
 
 ---
 
 <p align="center">
-<img height="155" src="https://github-readme-stats.vercel.app/api?username=Arshad-WD&show_icons=true&theme=default&hide_border=true&bg_color=f4f1ea&title_color=b91c1c&icon_color=111827"/>
-<img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arshad-WD&layout=compact&theme=default&hide_border=true&bg_color=f4f1ea&title_color=b91c1c"/>
+<img height="150" src="https://github-readme-stats.vercel.app/api?username=Arshad-WD&show_icons=true&theme=dark&hide_border=true&bg_color=0a0a0b&title_color=d6b25e&icon_color=d6b25e"/>
+<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arshad-WD&layout=compact&theme=dark&hide_border=true&bg_color=0a0a0b&title_color=d6b25e"/>
 </p>
 
-<p align="center"><sub>Next station: your team · Remote · Immediate joiner</sub></p>
+<p align="center"><sub>Mumbai · Remote · Immediate joiner</sub></p>

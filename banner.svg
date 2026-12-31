@@ -1,27 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440">
-<defs>
-<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#050816"/><stop offset=".55" stop-color="#0b1026"/><stop offset="1" stop-color="#1b0f3b"/></linearGradient>
-<linearGradient id="txt" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset=".5" stop-color="#c084fc"/><stop offset="1" stop-color="#fb923c"><animate attributeName="x1" values="0;.4;0" dur="8s" repeatCount="indefinite"/><animate attributeName="x2" values="1;1.4;1" dur="8s" repeatCount="indefinite"/></stop></linearGradient>
-<filter id="blur"><feGaussianBlur stdDeviation="55"/></filter>
-</defs>
-<rect width="1200" height="440" rx="32" fill="url(#bg)"/>
-<g filter="url(#blur)" opacity=".55">
-<circle cx="220" cy="80" r="150" fill="#0891b2"><animate attributeName="cx" values="220;420;220" dur="14s" repeatCount="indefinite"/></circle>
-<circle cx="980" cy="360" r="170" fill="#7c3aed"><animate attributeName="cx" values="980;760;980" dur="16s" repeatCount="indefinite"/></circle>
-<circle cx="1080" cy="60" r="110" fill="#ea580c" opacity=".6"><animate attributeName="cy" values="60;170;60" dur="12s" repeatCount="indefinite"/></circle>
-</g>
-<g stroke="#ffffff" opacity=".07"><path d="M0 110H1200M0 220H1200M0 330H1200M200 0V440M400 0V440M600 0V440M800 0V440M1000 0V440"/></g>
-<rect x="64" y="54" width="352" height="40" rx="20" fill="#022c22" stroke="#2dd4bf"/>
-<circle cx="90" cy="74" r="7" fill="#2dd4bf"><animate attributeName="opacity" values="1;.25;1" dur="1.8s" repeatCount="indefinite"/></circle>
-<text x="110" y="81" font-family="Inter,Arial" font-size="18" fill="#99f6e4">Available · Remote · Immediate</text>
-<text x="62" y="182" font-family="Inter,Arial" font-size="86" font-weight="850" fill="#f8fafc">Arshad</text>
-<text x="62" y="262" font-family="Inter,Arial" font-size="86" font-weight="850" fill="url(#txt)">Chaudhary</text>
-<text x="66" y="312" font-family="Inter,Arial" font-size="26" fill="#cbd5e1">Full-stack engineer shipping products for real clients.</text>
-<g font-family="ui-monospace,Menlo,monospace" font-size="19" fill="#e2e8f0">
-<rect x="64" y="344" width="430" height="48" rx="12" fill="#020617" opacity=".75" stroke="#334155"/>
-<text x="86" y="375"><tspan fill="#34d399">$</tspan> next build &amp;&amp; ship --prod</text></g>
-<g font-family="Inter,Arial" fill="#f8fafc">
-<rect x="820" y="110" width="150" height="104" rx="18" fill="#ffffff" opacity=".08"/><text x="848" y="162" font-size="44" font-weight="850">4</text><text x="848" y="192" font-size="19" fill="#cbd5e1">clients</text>
-<rect x="990" y="110" width="150" height="104" rx="18" fill="#ffffff" opacity=".08"/><text x="1018" y="162" font-size="44" font-weight="850">8</text><text x="1018" y="192" font-size="19" fill="#cbd5e1">projects</text>
-<rect x="820" y="234" width="320" height="104" rx="18" fill="#ffffff" opacity=".08"/><text x="848" y="282" font-size="25" font-weight="750">Mumbai, India</text><text x="848" y="314" font-size="19" fill="#cbd5e1">Next.js · Node · Spring</text></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="460" viewBox="0 0 1200 460">
+<rect width="1200" height="460" fill="#f4f1ea"/>
+<g stroke="#111827" stroke-width="1" opacity=".08"><path d="M0 76H1200M0 152H1200M0 228H1200M0 304H1200M0 380H1200"/></g>
+<text x="56" y="66" font-family="ui-monospace,Menlo,monospace" font-size="19" letter-spacing="4" fill="#b91c1c">MUMBAI LOCAL · FULL-STACK LINE</text>
+<text x="52" y="142" font-family="Georgia,serif" font-size="76" font-weight="700" fill="#111827">Arshad Chaudhary</text>
+<text x="56" y="188" font-family="Inter,Arial" font-size="25" fill="#374151">Builds websites, stores &amp; apps. Ships from Mumbai, works remote.</text>
+<!-- route -->
+<path id="route" d="M70 330 C 260 250, 380 380, 560 310 S 900 240, 1130 320" fill="none" stroke="#111827" stroke-width="7" stroke-linecap="round"/>
+<path d="M70 330 C 260 250, 380 380, 560 310 S 900 240, 1130 320" fill="none" stroke="#dc2626" stroke-width="7" stroke-dasharray="2 18" stroke-linecap="round">
+<animate attributeName="stroke-dashoffset" values="0;-200" dur="6s" repeatCount="indefinite"/></path>
+<g font-family="ui-monospace,Menlo,monospace" font-size="18" fill="#111827" text-anchor="middle">
+<circle cx="70" cy="330" r="15" fill="#f4f1ea" stroke="#111827" stroke-width="6"/><text x="70" y="378">START</text>
+<circle cx="330" cy="322" r="15" fill="#f59e0b" stroke="#111827" stroke-width="6"/><text x="330" y="286">MERCHFLOW</text>
+<circle cx="590" cy="308" r="15" fill="#38bdf8" stroke="#111827" stroke-width="6"/><text x="590" y="356">SKYDRIVE</text>
+<circle cx="850" cy="282" r="15" fill="#a78bfa" stroke="#111827" stroke-width="6"/><text x="850" y="246">BOUNTY</text>
+<circle cx="1130" cy="320" r="17" fill="#dc2626" stroke="#111827" stroke-width="6"/><text x="1088" y="370">YOUR TEAM?</text></g>
+<!-- train -->
+<g><rect x="-34" y="-18" width="68" height="36" rx="9" fill="#111827"/><rect x="-26" y="-11" width="16" height="14" rx="3" fill="#fde68a"/><rect x="-4" y="-11" width="16" height="14" rx="3" fill="#fde68a"/><rect x="18" y="-11" width="10" height="14" rx="3" fill="#fde68a"/>
+<animateMotion dur="11s" repeatCount="indefinite" rotate="auto"><mpath href="#route"/></animateMotion></g>
+<text x="56" y="432" font-family="ui-monospace,Menlo,monospace" font-size="18" fill="#6b7280">4 CLIENTS · 8 PROJECTS · NEXT.JS / NODE / SPRING / POSTGRES</text>
 </svg>

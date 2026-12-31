@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Arshad Chaudhary
 
-<!--
-**Arshad-WD/Arshad-WD** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-Stack Engineer building websites, e-commerce stores and apps. Mumbai, India · Remote.
 
-Here are some ideas to get you started:
+**Stack:** Next.js · React · TypeScript · Node.js · NestJS · Spring Boot · PostgreSQL · Prisma · React Native · Docker
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Highlights
+- **MerchFlow** — multi-merchant platform where merchants create payment links and sell online services, live with real merchant users: https://app.digital-merchflow.com
+- **SkyDrive** — cloud storage built from scratch with Spring Boot, Docker and MinIO, malware scanning on every upload
+- **Automated Trading Script** — client project sending Telegram buy/sell alerts
+- **DAO Bug Bounty** — 1st Runner-Up
+- 4 freelance clients · 8 projects delivered
+
+## Links
+- Portfolio: https://jenixweblancer.in
+- LinkedIn: https://www.linkedin.com/in/arshad-chaudhary-388312288/

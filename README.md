@@ -1,15 +1,24 @@
-# Hi, I'm Arshad Chaudhary
+```text
+$ whoami
+arshad-chaudhary — full-stack engineer, mumbai · remote
 
-Full-Stack Engineer building websites, e-commerce stores and apps. Mumbai, India · Remote.
+$ cat stack.txt
+next.js · react · typescript · node.js · nestjs
+spring-boot · postgresql · prisma · react-native · docker
 
-**Stack:** Next.js · React · TypeScript · Node.js · NestJS · Spring Boot · PostgreSQL · Prisma · React Native · Docker
+$ ls ./shipped
+merchflow/    payment links for merchants, live with real users
+skydrive/     cloud storage from scratch, malware scan on upload
+bountysentry/ dao bug bounty platform — 1st runner-up
 
-## Highlights
-- **MerchFlow** — multi-merchant platform where merchants create payment links and sell online services, live with real merchant users: https://app.digital-merchflow.com
-- **SkyDrive** — cloud storage built from scratch with Spring Boot, Docker and MinIO, malware scanning on every upload
-- **DAO Bug Bounty** — 1st Runner-Up
-- 4 freelance clients · 8 projects delivered
+$ ./stats --clients
+4 clients · 8 projects delivered
 
-## Links
-- Portfolio: https://jenixweblancer.in
-- LinkedIn: https://www.linkedin.com/in/arshad-chaudhary-388312288/
+$ open links
+portfolio  https://jenixweblancer.in
+merchflow  https://app.digital-merchflow.com
+linkedin   https://www.linkedin.com/in/arshad-chaudhary-388312288/
+
+$ status
+open to software / full-stack roles — remote
+```

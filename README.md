@@ -1,4 +1,4 @@
-<p align="center"><img src="./banner.svg" width="100%" alt="Arshad Chaudhary — Full-Stack Engineer"/></p>
+<p align="center"><img src="./banner-premium.svg" width="100%" alt="Arshad Chaudhary — Full-Stack Engineer"/></p>
 
 <p align="center"><a href="https://jenixweblancer.in"><b>Portfolio</b></a> &nbsp;·&nbsp; <a href="https://app.digital-merchflow.com"><b>MerchFlow</b></a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/arshad-chaudhary-388312288/"><b>LinkedIn</b></a></p>
 
